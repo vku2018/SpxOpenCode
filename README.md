@@ -56,7 +56,7 @@ All features are implemented as plugins — zero OpenCode core modifications unl
 |---------|---------|-------------|
 | **SpxStatusBar** | — | Persistent footer: accept mode, git branch, provider count, last error |
 | **SpxFallback** | — | Classifies `session.error` events into friendly, actionable notifications |
-| **SpxDoctor** | `/doctor` | Health check: providers, git, MCP servers, LSP; per-provider latency |
+| **SpxDoctor** | `/doctor` | [Health check](docs/doctor.md): providers, git, MCP servers, LSP; per-provider latency |
 
 ### Skills
 
